@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darfin Julieth Bernal Ramirez - Curriculum Vitae</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --slate-primary: #1e293b;
+            --rose-gold: #c08497;
+            --rose-accent: #fdf2f8;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f1f5f9;
+            color: var(--slate-primary);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Marcellus', serif;
+        }
+
+        .glass-sidebar {
+            background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        .content-card {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+        }
+
+        .badge-date {
+            background: linear-gradient(90deg, #be185d 0%, #db2777 100%);
+        }
+
+        .skill-tag {
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            border-color: var(--rose-gold);
+            background-color: var(--rose-accent);
+        }
+
+        .experience-border {
+            position: relative;
+        }
+
+        .experience-border::before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 0;
+            height: 100%;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--rose-gold), transparent);
+        }
+
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .content-card { box-shadow: none; border: none; }
+            .glass-sidebar { background: #1e293b !important; -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body class="md:py-12 px-0 md:px-4">
+    <div class="max-w-6xl mx-auto content-card bg-white rounded-none md:rounded-3xl overflow-hidden flex flex-col md:flex-row min-h-screen">
+        
+        <!-- SIDEBAR IZQUIERDO -->
+        <aside class="w-full md:w-1/3 glass-sidebar text-white p-10 flex flex-col justify-between">
+            <div>
+                <!-- Perfil -->
+                <div class="text-center mb-10">
+                    <div class="inline-block p-1 border-2 border-pink-400/30 rounded-full mb-6">
+                        <div class="w-32 h-32 bg-slate-800 rounded-full flex items-center justify-center text-4xl shadow-inner">
+                            <i class="fas fa-user-tie text-pink-300"></i>
+                        </div>
+                    </div>
+                    <h1 class="text-3xl font-light tracking-[0.2em] uppercase mb-2">Darfin Julieth</h1>
+                    <h2 class="text-xl text-pink-300/80 font-light tracking-[0.1em] italic">Bernal Ramirez</h2>
+                </div>
+
+                <!-- Contacto -->
+                <div class="space-y-6 mb-12">
+                    <h3 class="text-xs font-bold uppercase tracking-[0.3em] text-pink-400 border-b border-white/10 pb-2">Información de contacto</h3>
+                    <div class="space-y-4 text-sm font-light">
+                        <a href="tel:603315678" class="flex items-center gap-4 hover:text-pink-300 transition-colors">
+                            <i class="fas fa-phone-alt w-5 text-pink-400/70"></i>
+                            <span>+34 603 315 678</span>
+                        </a>
+                        <a href="mailto:dayu0610@gmail.com" class="flex items-center gap-4 hover:text-pink-300 transition-colors">
+                            <i class="fas fa-envelope w-5 text-pink-400/70"></i>
+                            <span class="break-all">dayu0610@gmail.com</span>
+                        </a>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-map-marker-alt w-5 text-pink-400/70"></i>
+                            <span>Calle Martia Auxiliadora 30, Valencia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competencias -->
+                <div class="space-y-6 mb-12">
+                    <h3 class="text-xs font-bold uppercase tracking-[0.3em] text-pink-400 border-b border-white/10 pb-2">Habilidades Clave</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[10px] uppercase tracking-wider bg-white/5 border border-white/10 px-3 py-1 rounded">Gestión ERP</span>
+                        <span class="text-[10px] uppercase tracking-wider bg-white/5 border border-white/10 px-3 py-1 rounded">Soporte Técnico N1</span>
+                        <span class="text-[10px] uppercase tracking-wider bg-white/5 border border-white/10 px-3 py-1 rounded">Optimización de Stock</span>
+                        <span class="text-[10px] uppercase tracking-wider bg-white/5 border border-white/10 px-3 py-1 rounded">KPIs de Venta</span>
+                        <span class="text-[10px] uppercase tracking-wider bg-white/5 border border-white/10 px-3 py-1 rounded">Atención Multilingüe</span>
+                    </div>
+                </div>
+
+                <!-- Otros Datos -->
+                <div class="space-y-4">
+                    <h3 class="text-xs font-bold uppercase tracking-[0.3em] text-pink-400 border-b border-white/10 pb-2">Acreditaciones</h3>
+                    <ul class="text-sm space-y-2 font-light">
+                        <li class="flex justify-between"><span>Permiso de Conducir</span> <span class="text-pink-300">B1 / A2</span></li>
+                        <li class="flex justify-between"><span>Carretillas Elevadoras</span> <span class="text-pink-300">Válido</span></li>
+                        <li class="flex justify-between"><span>Inglés Técnico</span> <span class="text-pink-300">Básico</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-white/5 text-center no-print">
+                <button onclick="window.print()" class="w-full bg-white/10 hover:bg-white/20 text-white border border-white/20 py-3 rounded-xl transition-all flex items-center justify-center gap-2 text-sm uppercase tracking-widest">
+                    <i class="fas fa-download"></i> Guardar PDF
+                </button>
+            </div>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="flex-1 p-8 md:p-16">
+            
+            <!-- Resumen -->
+            <section class="mb-16">
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-[0.4em] mb-6">Perfil Estratégico</h3>
+                <p class="text-xl md:text-2xl font-light leading-relaxed text-gray-700 italic">
+                    "Profesional con visión operativa integrada, con capacidad probada para gestionar flujos de trabajo complejos en entornos dinámicos. Experta en vincular la excelencia en el servicio al cliente con la eficiencia logística y comercial."
+                </p>
+            </section>
+
+            <!-- Experiencia -->
+            <section class="mb-16">
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-[0.4em] mb-10">Trayectoria Profesional</h3>
+                
+                <div class="space-y-12 ml-6">
+                    <!-- Five Guys -->
+                    <div class="experience-border">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 gap-2">
+                            <h4 class="text-xl font-bold tracking-tight">FIVE GUYS - OPERACIONES</h4>
+                            <span class="badge-date text-white text-[10px] px-3 py-1 rounded-full font-bold self-start">ACTUALIDAD</span>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Liderazgo en la ejecución de estándares operativos de alta exigencia. Supervisión de la cadena de servicio, control de calidad inmediata y gestión de flujos de clientes en horas pico, garantizando una experiencia de usuario superior mediante la eficiencia en tiempos de respuesta.
+                        </p>
+                    </div>
+
+                    <!-- Marktel -->
+                    <div class="experience-border">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 gap-2">
+                            <h4 class="text-xl font-bold tracking-tight">MARKTEL (YOIGO)</h4>
+                            <span class="bg-gray-200 text-gray-700 text-[10px] px-3 py-1 rounded-full font-bold self-start">2024</span>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Especialista en Soporte Técnico Nivel 1. Gestión de resolución de incidencias críticas mediante herramientas de ticketing, soporte remoto y diagnóstico de redes. Enfoque en la reducción de tiempos de resolución y mejora del índice de satisfacción del cliente (CSAT).
+                        </p>
+                    </div>
+
+                    <!-- Obragedon -->
+                    <div class="experience-border">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 gap-2">
+                            <h4 class="text-xl font-bold tracking-tight">OBRAGEDON MADRID</h4>
+                            <span class="bg-gray-200 text-gray-700 text-[10px] px-3 py-1 rounded-full font-bold self-start">2023</span>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Consultoría de atención al cliente presencial y gestión administrativa. Responsable de la primera línea de asesoramiento comercial, tramitación de expedientes y soporte directo a la dirección comercial para la captación y retención de cuentas.
+                        </p>
+                    </div>
+
+                    <!-- Foodor -->
+                    <div class="experience-border">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 gap-2">
+                            <h4 class="text-xl font-bold tracking-tight">FOODOR - ISRAEL</h4>
+                            <span class="bg-gray-200 text-gray-700 text-[10px] px-3 py-1 rounded-full font-bold self-start">2019 — 2023</span>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Gestión integral de la cadena operativa: Auditoría de inventarios, facturación B2B/B2C y control de mermas. Coordinación de logística interna y servicios auxiliares en un entorno internacional, adaptando protocolos de comunicación a diversos perfiles culturales.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Educación -->
+            <section>
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-[0.4em] mb-10">Cualificación Académica</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="border-l-4 border-pink-100 pl-4">
+                        <p class="text-xs font-bold text-pink-600">2023 — 2026</p>
+                        <h5 class="font-bold text-gray-800 uppercase text-sm mt-1">G. S. Logística y Transporte</h5>
+                        <p class="text-xs text-gray-500 mt-1 italic">Instituto de Bachillerato Especializado (IBE)</p>
+                    </div>
+                    <div class="border-l-4 border-pink-100 pl-4">
+                        <p class="text-xs font-bold text-pink-600">2024 — 2024</p>
+                        <h5 class="font-bold text-gray-800 uppercase text-sm mt-1">Marketing en Ventas Internacional</h5>
+                        <p class="text-xs text-gray-500 mt-1 italic">Labora - Certificación Profesional</p>
+                    </div>
+                    <div class="border-l-4 border-pink-100 pl-4 md:col-span-2">
+                        <p class="text-xs font-bold text-pink-600">Homologado 2023</p>
+                        <h5 class="font-bold text-gray-800 uppercase text-sm mt-1">Bachillerato Académico</h5>
+                        <p class="text-xs text-gray-500 mt-1 italic">Reconocimiento por el Ministerio de Educación (España)</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Referencias sutiles -->
+    <div class="max-w-6xl mx-auto mt-8 px-10 flex justify-center md:justify-end gap-10 text-gray-400 text-[10px] uppercase tracking-widest no-print">
+        <p>Ref: Natalie Apala | 661 187 297</p>
+        <p>Ref: Maria Arias | 647 055 196</p>
+    </div>
+
+    <script>
+        // Animación de entrada suave
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.experience-border, .border-l-4');
+            elements.forEach((el, i) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateX(-10px)';
+                el.style.transition = `all 0.5s ease-out ${i * 0.1}s`;
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateX(0)';
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>
